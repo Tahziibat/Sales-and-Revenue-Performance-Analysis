@@ -6,6 +6,11 @@ This project focuses on analyzing the performance of a Nigerian retail business 
 	
 The analysis aims to provide business insights that help decision-makers identify revenue drivers, evaluate product and category performance, and uncover areas of improvement across the business.
 
+<img width="1200" height="800" alt="a49054b5977e38892f9fe339a11f5980" src="https://github.com/user-attachments/assets/4090f312-f806-4101-9674-fc7c4d48f2fc" />
+<img width="1200" height="800" alt="9a4aed77ffecbfde6089f2a56447f80b" src="https://github.com/user-attachments/assets/77aa3ca7-dfe4-4ab8-856c-19b8b902d37d" />
+
+
+
 ### Data Description 
 
 The dataset contains 6,000 transactional records from physical stores and online channels across multiple branches, covering the period from 2024 to 2026.
